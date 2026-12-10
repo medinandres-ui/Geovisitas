@@ -1,0 +1,366 @@
+[
+  {
+    "codigo": "1",
+    "vereda": "ALTO DEL NARANJO",
+    "municipio": "Por verificar",
+    "lat": 5.00022222,
+    "lng": -75.56277778,
+    "grupo": "Inicial",
+    "indicaciones": "LA CHORRERA ,A 1.500 MTRS DE LA VIA MANIZALES-CHINCHINÁ",
+    "observaciones": "INSTALACIÓN POZO SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "2",
+    "vereda": "CUCHILLA DE LOS SANTA",
+    "municipio": "Por verificar",
+    "lat": 5.08358333,
+    "lng": -75.54327778,
+    "grupo": "Inicial",
+    "indicaciones": "FINCA EL SILENCIO PUEBLO TAPAO",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "3",
+    "vereda": "EL ROSARIO",
+    "municipio": "Por verificar",
+    "lat": 5.05233333,
+    "lng": -75.56338889,
+    "grupo": "Inicial",
+    "indicaciones": "BAJANDO POR EL RESTAURANTE LAS PALMAS ,A TRES CUADRAS DE LA PANAMERICANA",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "4",
+    "vereda": "CUCHILLA DE LOS SANTA",
+    "municipio": "Por verificar",
+    "lat": 5.08644444,
+    "lng": -75.52997222,
+    "grupo": "Inicial",
+    "indicaciones": "FINCA LA COLINA - BAJANDO POR ZACATIN POR LAS PLACAS HUELLAS A TRES CUADRAS LA ULTIMA CASA DE COLOR AZUL",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO CORPOCALDAS ESTA VIGILANDO EL VERTIMIENTO",
+    "alertas": []
+  },
+  {
+    "codigo": "5",
+    "vereda": "PATIO BONITO",
+    "municipio": "Por verificar",
+    "lat": 5.11055556,
+    "lng": -75.55833333,
+    "grupo": "Inicial",
+    "indicaciones": "EN LA FONDA DE PATIO BONITO SE PREGUNTA POR LA FINCA LA ENRRAMADA, FINCA PANELERA QUEDA POR LA VIA A FARALLONES UN CAMINO A MANO DERECHA SE INGRESA CINCO MINUTOS HACIA ADENTRO EN MOTO",
+    "observaciones": "INSTALACIÓN SISTEMA SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "6",
+    "vereda": "ALTO DEL ZARZO",
+    "municipio": "Por verificar",
+    "lat": 4.98888889,
+    "lng": -75.58638889,
+    "grupo": "Inicial",
+    "indicaciones": "en el sector del pescador, a mano derecha sentido hacia chinchiná, se entra aproximadamente 5 cuadras hacia arriba",
+    "observaciones": "INSTALACIÓN SISTEMA SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "7",
+    "vereda": "SAN PEREGRINO",
+    "municipio": "Por verificar",
+    "lat": 5.05555556,
+    "lng": -75.57166667,
+    "grupo": "Inicial",
+    "indicaciones": "BAJANDO PARA VIGA VIEJA DONDE TERMINA LA SEGUNDA PLACA HUELLA, CASA VILLARODRIGO",
+    "observaciones": "INSTALACIÓN SISTEMA SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "8",
+    "vereda": "CUCHILLA DE LOS SANTA",
+    "municipio": "Por verificar",
+    "lat": 5.08616667,
+    "lng": -75.53766667,
+    "grupo": "Inicial",
+    "indicaciones": "Vereda Cuchilla de los Santas Finca Fatima",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "9",
+    "vereda": "LA CHINA SECTOR EL RODEO",
+    "municipio": "Por verificar",
+    "lat": 5.0615,
+    "lng": -75.58577778,
+    "grupo": "Inicial",
+    "indicaciones": "PREDIO EL DESCANSO",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "10",
+    "vereda": "LA CHINA SECTOR EL RODEO",
+    "municipio": "Por verificar",
+    "lat": 5.06155556,
+    "lng": -75.58975,
+    "grupo": "Inicial",
+    "indicaciones": "PREDIO EL RODEITO A 5 MINUTOS DE LA VIA PRINCIPAL",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "11",
+    "vereda": "QUIEBRA DEL BILLAR",
+    "municipio": "Por verificar",
+    "lat": 5.05944444,
+    "lng": -75.55955556,
+    "grupo": "Inicial",
+    "indicaciones": "PREDIO LOS 3 MOSQUETEROS,A 100 MTS DE LA PANAMERICANA",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "12",
+    "vereda": "SAN PEREGRINO",
+    "municipio": "Por verificar",
+    "lat": 5.05388889,
+    "lng": -75.5725,
+    "grupo": "Inicial",
+    "indicaciones": "PREDIIO MARIA PAZ SECTOR ANTIGUO COLEGIO",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "13",
+    "vereda": "HOYO FRÍO",
+    "municipio": "Por verificar",
+    "lat": 4.98611111,
+    "lng": -75.58944444,
+    "grupo": "Inicial",
+    "indicaciones": "CERCA A CENICAFÉ,SECTOR EL PESCADOR,A 80 MTRS DE LA VIA MANIZALES-CHINCHINÁ",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": [
+      "Coordenada compartida"
+    ]
+  },
+  {
+    "codigo": "14",
+    "vereda": "SAN PEREGRINO",
+    "municipio": "Por verificar",
+    "lat": 4.98611111,
+    "lng": -75.58944444,
+    "grupo": "Inicial",
+    "indicaciones": "EL RODEO,ENTRADA A LA VEREDA",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": [
+      "Coordenada compartida"
+    ]
+  },
+  {
+    "codigo": "15",
+    "vereda": "SAN PEREGRINO",
+    "municipio": "Por verificar",
+    "lat": 5.06230556,
+    "lng": -75.58369444,
+    "grupo": "Inicial",
+    "indicaciones": "EL RODEO A 500 MTS DE LA ENTRADA",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "16",
+    "vereda": "MORROGORDO",
+    "municipio": "Por verificar",
+    "lat": 5.09019444,
+    "lng": -75.56855556,
+    "grupo": "Inicial",
+    "indicaciones": "AL BORDE DE LA VIA,PARTE BAJA DE LA VEREDA",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "17",
+    "vereda": "MANZANARES",
+    "municipio": "Por verificar",
+    "lat": 5.07616667,
+    "lng": -75.56444444,
+    "grupo": "Inicial",
+    "indicaciones": "PREDIO LA ESMERALDA",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "18",
+    "vereda": "QUIEBRA DEL BILLAR",
+    "municipio": "Por verificar",
+    "lat": 5.05597222,
+    "lng": -75.56022222,
+    "grupo": "Inicial",
+    "indicaciones": "PREDIO EL REFUGIO",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "19",
+    "vereda": "VEREDA QUIBRA DEL BILLAR",
+    "municipio": "Por verificar",
+    "lat": 5.05933333,
+    "lng": -75.55716667,
+    "grupo": "Inicial",
+    "indicaciones": "BAJA SAN PEREGRINO LLEGA AL TRAMBO Y SE DEVULEVE - PRIMER CACERIO A MANO DERECHA - FINCA EL VOLCAN O EN FRENTE",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "20",
+    "vereda": "SANTA CLARA",
+    "municipio": "Por verificar",
+    "lat": 5.08555556,
+    "lng": -75.56405556,
+    "grupo": "Inicial",
+    "indicaciones": "FINCA LOS MANDARINOS",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "21",
+    "vereda": "MORROGORDO",
+    "municipio": "Por verificar",
+    "lat": 5.09422222,
+    "lng": -75.56047222,
+    "grupo": "Inicial",
+    "indicaciones": "CASA 39,AL LADO DE LA VIA PRINCIPAL",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "22",
+    "vereda": "MORROGORDO",
+    "municipio": "Por verificar",
+    "lat": 5.08855556,
+    "lng": -75.56872222,
+    "grupo": "Inicial",
+    "indicaciones": "A 200 METROS DE LA VIA PRINCIPAL,TIENE ACCESO VEHICULAR,TIENE AGUA DE LA EMPRESA,NECESITA URGENTE EL SISTEMA SEPTICO",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": []
+  },
+  {
+    "codigo": "23",
+    "vereda": "EL RODEO",
+    "municipio": "Por verificar",
+    "lat": 5.10388889,
+    "lng": -75.97444444,
+    "grupo": "Reemplazo",
+    "indicaciones": "FINCA LA PONDEROSA, casa No 2",
+    "observaciones": "INSTALACIÓN DE POZO SÉPTICO",
+    "alertas": [
+      "Coordenada compartida",
+      "Ubicación atípica: verificar antes de viajar"
+    ]
+  },
+  {
+    "codigo": "24",
+    "vereda": "EL RODEO",
+    "municipio": "Por verificar",
+    "lat": 5.10388889,
+    "lng": -75.97444444,
+    "grupo": "Reemplazo",
+    "indicaciones": "FINCA LA PONDEROSA, casa No 1",
+    "observaciones": "",
+    "alertas": [
+      "Coordenada compartida",
+      "Ubicación atípica: verificar antes de viajar"
+    ]
+  },
+  {
+    "codigo": "25",
+    "vereda": "PATIO BONITO",
+    "municipio": "Por verificar",
+    "lat": 5.11055556,
+    "lng": -75.56111111,
+    "grupo": "Reemplazo",
+    "indicaciones": "",
+    "observaciones": "",
+    "alertas": []
+  },
+  {
+    "codigo": "26",
+    "vereda": "PATIO BONITO",
+    "municipio": "Por verificar",
+    "lat": 5.10916667,
+    "lng": -75.56138889,
+    "grupo": "Reemplazo",
+    "indicaciones": "",
+    "observaciones": "",
+    "alertas": []
+  },
+  {
+    "codigo": "27",
+    "vereda": "PATIO BONITO",
+    "municipio": "Por verificar",
+    "lat": 5.11027778,
+    "lng": -75.56277778,
+    "grupo": "Reemplazo",
+    "indicaciones": "",
+    "observaciones": "",
+    "alertas": []
+  },
+  {
+    "codigo": "28",
+    "vereda": "SAN MATEO",
+    "municipio": "Por verificar",
+    "lat": 5.01361111,
+    "lng": -75.57527778,
+    "grupo": "Reemplazo",
+    "indicaciones": "FINCA QUINCE LETRAS, DE LA VIOLETA HACIA ARRIBA POR LA PENDIENTE Y COGE TODO LO QUE ES TRAVESIA HACIA LA ESCUELA SAN MATEO, DE LA ESCUELA 6 MINUTOS BAJANDO.",
+    "observaciones": "",
+    "alertas": []
+  },
+  {
+    "codigo": "29",
+    "vereda": "ALTO DEL NARANJO",
+    "municipio": "Por verificar",
+    "lat": 4.99916667,
+    "lng": -75.56277778,
+    "grupo": "Reemplazo",
+    "indicaciones": "FINCA EL JARDIN, DONDE QUEDAN LAS PISCINAS, AL FRENTE ESTA LA FINCA EL JARDIN VIVE EN LA PARTE BAJA.",
+    "observaciones": "",
+    "alertas": []
+  },
+  {
+    "codigo": "30",
+    "vereda": "EL AGUILA",
+    "municipio": "Por verificar",
+    "lat": 5.10138889,
+    "lng": -75.51361111,
+    "grupo": "Reemplazo",
+    "indicaciones": "KM 4 VIA NEIRA PLAN SANTA ISABEL, CASA 23 VILLA ISABEL",
+    "observaciones": "",
+    "alertas": []
+  },
+  {
+    "codigo": "31",
+    "vereda": "EL ROSARIO",
+    "municipio": "Por verificar",
+    "lat": 5.09583333,
+    "lng": -75.94194444,
+    "grupo": "Reemplazo",
+    "indicaciones": "CASA NO 4, SECTOR ALFARO VIA VENECIA.",
+    "observaciones": "",
+    "alertas": [
+      "Ubicación atípica: verificar antes de viajar"
+    ]
+  },
+  {
+    "codigo": "32",
+    "vereda": "EL CHUZO",
+    "municipio": "Por verificar",
+    "lat": 5.0825,
+    "lng": -75.57277778,
+    "grupo": "Reemplazo",
+    "indicaciones": "FINCA LA AURORA, ANTES DE LA ESCUELA DEL CHUZO, SE SUBE A MANO IZQUIERDA POR UNA PLACA HUELLA",
+    "observaciones": "",
+    "alertas": []
+  }
+]

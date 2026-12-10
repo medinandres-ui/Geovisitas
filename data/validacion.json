@@ -1,0 +1,46 @@
+{
+  "registros": 32,
+  "ubicaciones_unicas": 30,
+  "errores": [],
+  "alertas": [
+    {
+      "codigo": "13",
+      "alertas": [
+        "Coordenada compartida"
+      ]
+    },
+    {
+      "codigo": "14",
+      "alertas": [
+        "Coordenada compartida"
+      ]
+    },
+    {
+      "codigo": "23",
+      "alertas": [
+        "Coordenada compartida",
+        "Ubicación atípica: verificar antes de viajar"
+      ]
+    },
+    {
+      "codigo": "24",
+      "alertas": [
+        "Coordenada compartida",
+        "Ubicación atípica: verificar antes de viajar"
+      ]
+    },
+    {
+      "codigo": "31",
+      "alertas": [
+        "Ubicación atípica: verificar antes de viajar"
+      ]
+    }
+  ],
+  "datum": "WGS84 supuesto, no confirmado",
+  "criterio_atipicos": "Más de 20 km de la mediana espacial",
+  "privacidad": "Sin nombres, documentos ni teléfonos; texto libre requiere revisión",
+  "texto_revisado": [
+    "6",
+    "17"
+  ]
+}
